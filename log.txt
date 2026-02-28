@@ -1,0 +1,9 @@
+Ronda 0: El numero 2 es menor que el secreto
+Ronda 1: El numero 40 es mayor que el secreto
+Ronda 2: El numero 34 es mayor que el secreto
+Ronda 3: El numero 30 es mayor que el secreto
+Ronda 4: El numero 25 es mayor que el secreto
+Ronda 5: El numero 20 es mayor que el secreto
+Ronda 6: El numero 18 es mayor que el secreto
+Ronda 7: Bien hecho, has ganado!!
+El numero secreto era: 14
